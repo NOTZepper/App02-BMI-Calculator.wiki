@@ -16,3 +16,10 @@ BMI Chart Used:
 > The weight status has been taken directly from WHO to ensure the authenticity of the results
 # Testing 
 # Evaluation
+The BMI calculator is a well-designed and useful application that provides an accurate and easy way for users to calculate their BMI and determine their weight status. The calculator has several features that make it user-friendly, including dual unit support, accurate BMI calculation, and weight status determination.
+
+One potential improvement for the application could be to add more detailed information on the user's BMI calculation and weight status. For example, providing information on the health risks associated with being underweight, overweight, or obese could help users better understand the importance of maintaining a healthy weight. Additionally, the application could provide more personalised recommendations on diet and exercise based on the user's weight status and BMI.
+
+Another potential improvement for the application could be to add a feature that allows users to track their BMI and weight status over time. This could help users monitor their progress and stay motivated to maintain a healthy weight.
+
+Overall, the BMI calculator is a useful and well-designed application that provides an easy way for users to calculate their BMI and determine their weight status. With some potential improvements, such as providing more detailed information and adding a tracking feature, the application could become even more valuable to users looking to maintain a healthy weight.
