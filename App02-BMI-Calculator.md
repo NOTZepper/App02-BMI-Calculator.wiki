@@ -9,5 +9,10 @@ The BMI calculator is a console application designed to help users calculate the
 * Option for BAME and children: The application also provides additional information on the risks associated with BMI calculations for BAME groups and children.
 * App01 and App02 options: Users can choose between two different versions of the calculator, allowing for greater flexibility and personalisation.
 # Design
+BMI Chart Used:
+![image](https://user-images.githubusercontent.com/114736407/223045105-19c32879-1fbc-4fbb-b929-ca4e17460c5d.png)
+
+** Note
+> The weight status has been taken directly from WHO to ensure the authenticity of the results
 # Testing 
 # Evaluation
