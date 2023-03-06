@@ -34,6 +34,8 @@ BMI Chart Used:
 ## Running program again: No
 ![image](https://user-images.githubusercontent.com/114736407/223047035-2ca90890-e1cc-4a28-b87e-32e5794edb63.png)
 
+**NOTE**
+> The testing for the calculated results was done through visual indentification and comparasion with the chart provided above.
 # Evaluation
 The BMI calculator is a well-designed and useful application that provides an accurate and easy way for users to calculate their BMI and determine their weight status. The calculator has several features that make it user-friendly, including dual unit support, accurate BMI calculation, and weight status determination.
 
