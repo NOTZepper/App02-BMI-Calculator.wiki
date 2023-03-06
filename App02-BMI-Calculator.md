@@ -12,7 +12,7 @@ The BMI calculator is a console application designed to help users calculate the
 BMI Chart Used:
 ![image](https://user-images.githubusercontent.com/114736407/223045105-19c32879-1fbc-4fbb-b929-ca4e17460c5d.png)
 
-** Note
+**NOTE**
 > The weight status has been taken directly from WHO to ensure the authenticity of the results
 # Testing 
 # Evaluation
