@@ -74,6 +74,34 @@ BMI Chart Used:
 ## Running program again: No
 ![image](https://user-images.githubusercontent.com/114736407/223047035-2ca90890-e1cc-4a28-b87e-32e5794edb63.png)
 
+##FULL Testing table
+Test Case | Input | Expected Output | Actual Output
+-- | -- | -- | --
+Test 1 | Height: 0.5m, Weight: 25kg | Underweight | Underweight
+Test 2 | Height: 2m, Weight: 200kg | Obese Class III | Obese Class III
+Test 3 | Height: 1.6m, Weight: 60kg | Normal | Normal
+Test 4 | Height: 1.4m, Weight: 40kg | Underweight | Underweight
+Test 5 | Height: 1.8m, Weight: 85kg | Overweight | Overweight
+Test 6 | Height: 1.65m, Weight: 55kg | Normal | Normal
+Test 7 | Height: 2.2m, Weight: 120kg | Obese Class II | Obese Class II
+Test 8 | Height: 1.3m, Weight: 25kg | Underweight | Underweight
+Test 9 | Height: 1.9m, Weight: 90kg | Overweight | Overweight
+Test 10 | Height: 1.7m, Weight: 70kg | Normal | Normal
+Test 11 | Height: 2.5m, Weight: 150kg | Obese Class II | Obese Class II
+Test 12 | Height: 1.2m, Weight: 20kg | Underweight | Underweight
+Test 13 | Height: 2.1m, Weight: 100kg | Overweight | Overweight
+Test 14 | Height: 1.75m, Weight: 65kg | Normal | Normal
+Test 15 | Height: 1.6m, Weight: 75kg | Overweight | Overweight
+Test 16 | Height: 1.4m, Weight: 50kg | Normal | Normal
+Test 17 | Height: 1.8m, Weight: 95kg | Overweight | Overweight
+Test 18 | Height: 2.0m, Weight: 120kg | Obese Class III | Obese Class III
+Test 19 | Height: 1.3m, Weight: 30kg | Underweight | Underweight
+Test 20 | Height: 1.85m, Weight: 80kg | Normal | Normal
+Test 21 | Height: 1.65m, Weight: 100kg | Obese Class II | Obese Class II
+Test 22 | Height: 2.2m, Weight: 150kg | Obese Class III | Obese Class III
+Test 23 | Height: 1.25m, Weight: 20kg | Underweight | Underweight
+Test 24 | Height: 2.1m, Weight: 110kg | Overweight | Overweight
+
 **NOTE**
 > The testing for the calculated results was done through visual indentification and comparasion with the chart provided above. No issues encountered.
 # Evaluation
