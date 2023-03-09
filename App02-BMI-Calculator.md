@@ -102,8 +102,6 @@ Test 22 | Height: 2.2m, Weight: 150kg | Obese Class III | Obese Class III
 Test 23 | Height: 1.25m, Weight: 20kg | Underweight | Underweight
 Test 24 | Height: 2.1m, Weight: 110kg | Overweight | Overweight
 
-**NOTE**
-> The testing for the calculated results was done through visual indentification and comparasion with the chart provided above. No issues encountered.
 # Evaluation
 The BMI calculator is a well-designed and useful application that provides an accurate and easy way for users to calculate their BMI and determine their weight status. The calculator has several features that make it user-friendly, including dual unit support, accurate BMI calculation, and weight status determination.
 
