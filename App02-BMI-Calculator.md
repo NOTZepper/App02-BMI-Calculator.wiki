@@ -39,7 +39,7 @@ BMI Chart Used:
 ## Choosing the app to use
 ![image](https://user-images.githubusercontent.com/114736407/223046556-62b46e48-ca81-467f-b9ec-8a8d24d7fc08.png)
 
-## **Distance Converter**
+## Distance Converter
 ## Meters to Miles
 ![image](https://user-images.githubusercontent.com/114736407/223985072-51232ebd-c968-4e25-857e-6b7bf976ba3d.png)
 ## Meters to Feet
