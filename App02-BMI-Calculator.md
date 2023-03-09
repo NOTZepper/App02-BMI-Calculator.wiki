@@ -16,9 +16,6 @@ Obese Class I | 30.0 - 34.9
 Obese Class II | 35.0 - 39.9
 Obese Class III | >= 40.0
 
-<!--EndFragment-->
-</body>
-</html>
 # Design
 BMI Chart Used:
 ![image](https://user-images.githubusercontent.com/114736407/223045105-19c32879-1fbc-4fbb-b929-ca4e17460c5d.png)
