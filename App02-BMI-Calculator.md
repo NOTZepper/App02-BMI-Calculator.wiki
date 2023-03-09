@@ -16,6 +16,19 @@ Obese Class I | 30.0 - 34.9
 Obese Class II | 35.0 - 39.9
 Obese Class III | >= 40.0
 
+* Allows users a choice of imperial units or metric units
+* Imperial Units: weight in stones and pounds, height in feet and inches
+* Metric Units: weight in Kilograms, height in metres
+* Calculates and displays their BMI value in imperial or metric.
+* BMI = (weight in kg) / (height in metres)2
+* BMI = (weight in pounds) x 703 / (height in inches)2
+* Add code to your project so that the use can choose between App01 and App02
+* Displays a message explaining to BAME groups their extra risks.
+* Outputs error message when an invalid number is entered
+* Outputs an error message when an invalid choice is entered
+* A Mobile Phone App version of the calculator or
+* Adding adjustments for BAME, and Children
+
 # Design
 BMI Chart Used:
 ![image](https://user-images.githubusercontent.com/114736407/223045105-19c32879-1fbc-4fbb-b929-ca4e17460c5d.png)
