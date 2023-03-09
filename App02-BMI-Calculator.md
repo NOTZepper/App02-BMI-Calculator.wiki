@@ -74,7 +74,7 @@ BMI Chart Used:
 ## Running program again: No
 ![image](https://user-images.githubusercontent.com/114736407/223047035-2ca90890-e1cc-4a28-b87e-32e5794edb63.png)
 
-##FULL Testing table
+## FULL Testing table
 Test Case | Input | Expected Output | Actual Output
 -- | -- | -- | --
 Test 1 | Height: 0.5m, Weight: 25kg | Underweight | Underweight
