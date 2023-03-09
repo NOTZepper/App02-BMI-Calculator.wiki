@@ -6,6 +6,7 @@ The BMI calculator is a console application designed to help users calculate the
 * Calculates and displays their BMI value.
 * BMI = (weight in kg) / (height in metres)2
 * Outputs the WHO (World Health Organisation) weight status as illustrated below
+
 WHO Weight Status | BMI kg/m2
 -- | --
 Underweight | < 18.50
